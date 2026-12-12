@@ -1,0 +1,9 @@
+{
+  "name": "trainer-genshin-impact",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "stw3-c65e"
+}
+# 9zbs8w
