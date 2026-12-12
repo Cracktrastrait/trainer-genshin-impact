@@ -1,0 +1,13 @@
+name: node-ws3g338525
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node --test
+# h6y2-d8a6
+# 8uz3pt
