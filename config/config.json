@@ -1,0 +1,17 @@
+{
+  "build": "ws3g-338525",
+  "stack": [
+    "rust",
+    "ruby",
+    "bash",
+    "lua"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 217,
+  "rev": "f2ws-00fb"
+}
+# kd4cuu
