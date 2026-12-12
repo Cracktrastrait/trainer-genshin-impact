@@ -1,0 +1,8 @@
+[package]
+name = "trainer_genshin_impact"
+version = "0.5.3"
+edition = "2021"
+
+[dependencies]
+# jcmm-67a4
+# 2vy2dz
